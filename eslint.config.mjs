@@ -23,6 +23,9 @@ const eslintConfig = defineConfig([
     // Prisma 7 generated client — machine-generated, lives under src/ because
     // Prisma 7 requires a custom output path. Already gitignored.
     "src/generated/**",
+    // Cypress E2E test suite & CommonJS config (Modul 5)
+    "cypress/**",
+    "cypress.config.js",
   ]),
 ]);
 

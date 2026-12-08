@@ -1,0 +1,29 @@
+{
+  "umkm": {
+    "validSearchKeyword": "Kerupuk",
+    "notFoundKeyword": "ZzzTidakAdaUmkm99999",
+    "categorySlug": "kuliner"
+  },
+  "berita": {
+    "validSearchKeyword": "UMKM"
+  },
+  "adminLogin": {
+    "validEmail": "admin@pringgodani.desa.id",
+    "validPassword": "AdminPringgodani!2026",
+    "invalidEmail": "qa.invalid.test@pringgodani.desa.id",
+    "invalidPassword": "WrongPassword!2026"
+  },
+  "adminRegister": {
+    "belowMinName": "Budi Sant",
+    "exactMinName": "Budi Setya",
+    "validEmail": "admin.baru@pringgodani.desa.id",
+    "invalidEmail": "admin@pringgodani",
+    "shortPassword": "Pass123",
+    "validPassword": "Password@2026",
+    "mismatchPassword": "Berbeda@2026"
+  },
+  "forgotPassword": {
+    "invalidEmail": "admin@pringgodani",
+    "validEmail": "admin@pringgodani.desa.id"
+  }
+}
